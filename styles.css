@@ -236,12 +236,35 @@ h1 {
 }
 
 .app-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   margin-top: 20px;
   padding-top: 16px;
   border-top: 1px solid var(--border);
-  text-align: center;
   font-size: 0.9rem;
   color: var(--text-muted);
+}
+
+.btn-clear-completed {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid var(--danger);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--danger);
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn-clear-completed:hover:not(:disabled) {
+  background: var(--danger-soft);
+}
+
+.btn-clear-completed:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 
 /* ---------- 無障礙:僅供螢幕閱讀器 ---------- */
