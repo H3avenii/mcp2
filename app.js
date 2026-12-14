@@ -93,7 +93,7 @@ function getEmptyMessage() {
   if (currentFilter === 'active') {
     return '太棒了,沒有未完成的事項!';
   }
-  return '還沒有已完成的事項。';
+  return '目前沒有已完成的事項；取消勾選的項目只是被篩選條件隱藏，並未刪除。';
 }
 
 /** 依照目前的 todos 陣列與篩選條件,重新畫出整份清單 */
